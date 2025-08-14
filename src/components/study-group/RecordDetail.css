@@ -1,0 +1,117 @@
+.recordBody {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-top: 0px;
+  padding: 1rem;
+  margin: 0;
+}
+
+.recordBody h4 {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.recordContent {
+  border: 0;
+  width: 100%;
+  font-size: 1rem;
+  height: 100%;
+  margin-bottom: 1rem;
+  white-space: pre-line;
+  line-height: 1.6rem;
+}
+
+.buttonGroup {
+  flex-direction: row;
+  text-align: right;
+}
+
+.modifyButton {
+  border: 1px solid #b1b1b1;
+  background-color: #ffffff;
+  cursor: pointer;
+  padding: 0.3rem 0.5rem;
+  border-radius: 5px;
+}
+
+.modifyForm {
+  text-align: left;
+}
+
+.modifyForm h4 {
+  text-align: center;
+}
+
+.label {
+  font-weight: 500;
+  margin: 0.5rem 0 0.3rem;;
+  color: #333;
+}
+
+.input,
+.textarea {
+  padding: 0.65rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.textarea {
+  min-height: 200px;
+  resize: vertical;
+}
+
+.commentBody {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #ddd;
+  padding: 1rem 0;
+  gap: 5px;
+}
+
+.commentBody span:nth-child(1) {
+  font-weight: bold;
+}
+
+.commentBody span:nth-child(3) {
+  margin-top: 2px;
+  font-size: 0.8rem;
+  color: #686868;
+}
+
+.commentForm {
+  margin-top: 0.8rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.commentInput {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+}
+
+.commentButton {
+  padding: 0.5rem 0.8rem;
+  background-color: #6c7ae0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.commentButton:hover {
+  background-color: #5a68cc;
+}
+
+.commentButtonGroup {
+  display:flex;
+  text-align: left;
+  gap:3px;
+}
